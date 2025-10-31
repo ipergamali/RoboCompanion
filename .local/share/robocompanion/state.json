@@ -1,0 +1,17 @@
+{
+  "mood": "sleeping",
+  "mood_text": "Sleeping mode \ud83d\ude34",
+  "state": "sleep",
+  "animation": "robot_sleep.gif",
+  "position": 0.0,
+  "walking": false,
+  "energy": 94,
+  "last_active": "2025-10-31T00:49:54.720359+00:00",
+  "last_mood_update": "2025-10-31T00:54:29.397243+00:00",
+  "last_state_change": "2025-10-31T00:54:57.954188+00:00",
+  "last_energy_update": "2025-10-31T00:54:40.245183+00:00",
+  "walk_session_end": null,
+  "message": "",
+  "last_message_update": "2025-10-31T00:54:29.397246+00:00",
+  "last_event": "wave"
+}

@@ -1,0 +1,40 @@
+{
+  "KPlugin": {
+    "Id": "org.kde.plasma.robocompanion",
+    "Name": "RoboCompanion",
+    "Description": "A cute animated robot pet that walks, waves, and reacts to your desktop activity.",
+    "Icon": "preferences-desktop-robot",
+    "Version": "1.0",
+    "CompatVersion": "6.0",
+    "License": "GPLv3",
+    "Authors": [
+      {
+        "Name": "Joanne Pergamali",
+        "Email": "ipergamali@example.com"
+      }
+    ],
+    "ServiceTypes": [
+      "Plasma/Applet"
+    ],
+    "Category": "Fun",
+    "EnabledByDefault": true
+  },
+  "KPackage": {
+    "Id": "org.kde.plasma.robocompanion",
+    "Type": "Plasma/Applet",
+    "Structure": "Plasma/Applet",
+    "FormatVersion": 1,
+    "Name": "RoboCompanion",
+    "Description": "A cute animated robot pet that walks, waves, and reacts to your desktop activity.",
+    "Icon": "preferences-desktop-robot",
+    "Version": "1.0"
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-MainScript": "ui/main.qml",
+  "X-Plasma-API": "declarativeappletscript",
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-FormFactors": [
+    "planar",
+    "desktop"
+  ]
+}
